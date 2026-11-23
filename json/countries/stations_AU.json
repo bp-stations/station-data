@@ -13918,6 +13918,7 @@
             "mobile_enabled"
         ],
         "products": [
+            "bppulse",
             "e10",
             "lpg",
             "premium_unlead",
@@ -17263,7 +17264,10 @@
         "postcode": "5353",
         "telephone": "+61 8 8151 1211",
         "facilities": [
-            "toilet"
+            "toilet",
+            "barista_coffee",
+            "food_offer_instore",
+            "restaurant"
         ],
         "products": [
             "regular_diesel",
@@ -17408,6 +17412,42 @@
         "website": null,
         "watchlist_id": null,
         "formatted_address": "ZUPPS ROAD\n4419\nWANDOAN",
+        "channel_of_trade": null
+    },
+    {
+        "id": "AU-1627",
+        "name": "BP NEWTOWN",
+        "lat": -38.1579,
+        "lng": 144.3334,
+        "site_brand": "BP",
+        "country_code": "AU",
+        "address": "404 Shannon Avenue",
+        "city": "Newtown",
+        "state": "VIC",
+        "postcode": "3220",
+        "telephone": "+61 3 5272 1289",
+        "facilities": [
+            "toilet",
+            "krispy_kreme_donuts",
+            "food_offer_instore",
+            "bp_rewards_redemption",
+            "bp_rewards_unlocked",
+            "bp_rewards_cents_per_litre",
+            "loyalty",
+            "pump_rewards",
+            "restaurant"
+        ],
+        "products": [
+            "ad_blue_cannister",
+            "regular_diesel",
+            "ultimate_diesel",
+            "ultimate_unleaded",
+            "unlead",
+            "ad_blue"
+        ],
+        "website": null,
+        "watchlist_id": null,
+        "formatted_address": "404 Shannon Avenue\n3220\nNewtown",
         "channel_of_trade": null
     },
     {
@@ -23560,6 +23600,7 @@
         ],
         "products": [
             "ad_blue_cannister",
+            "ad_blue_pump",
             "e10",
             "lpg",
             "ultimate_diesel",
@@ -30303,7 +30344,10 @@
             "bp_rewards_cents_per_litre",
             "loyalty",
             "pump_rewards",
-            "truck_only"
+            "bpmeplus",
+            "bpme_technically_enabled",
+            "truck_only",
+            "mobile_enabled"
         ],
         "products": [
             "ad_blue_cannister",
@@ -36007,40 +36051,6 @@
         "channel_of_trade": null
     },
     {
-        "id": "AU-6043",
-        "name": "BP BAKERVILLE (RAKICH STORE)",
-        "lat": -31.7976,
-        "lng": 116.0213,
-        "site_brand": "BP",
-        "country_code": "AU",
-        "address": "1084 GREAT NORTHERN HIGHWAY",
-        "city": "BASKERVILLE",
-        "state": "WA",
-        "postcode": "6056",
-        "telephone": "+61 8 9296 4377",
-        "facilities": [
-            "rigid_access",
-            "cash_point",
-            "toilet",
-            "takeaway_food_offer",
-            "restaurant",
-            "takeaway_food"
-        ],
-        "products": [
-            "ad_blue_cannister",
-            "e10",
-            "lpg",
-            "premium_unlead",
-            "regular_diesel",
-            "unlead",
-            "ad_blue"
-        ],
-        "website": null,
-        "watchlist_id": null,
-        "formatted_address": "1084 GREAT NORTHERN HIGHWAY\n6056\nBASKERVILLE",
-        "channel_of_trade": null
-    },
-    {
         "id": "AU-6048",
         "name": "BP OPT WILCANNIA",
         "lat": -31.562292,
@@ -40071,6 +40081,7 @@
             "barista_coffee",
             "takeaway_food_offer",
             "food_offer_instore",
+            "bp_rewards_unlocked",
             "bp_rewards_cents_per_litre",
             "loyalty",
             "pump_rewards",
@@ -48113,53 +48124,6 @@
         "channel_of_trade": null
     },
     {
-        "id": "AU-7649",
-        "name": "BP AQUATIC PLACE (ROCKHAMPTON)",
-        "lat": -23.3569,
-        "lng": 150.5196,
-        "site_brand": "BP",
-        "country_code": "AU",
-        "address": "2 AQUATIC PLACE, PARK AVENUE",
-        "city": "ROCKHAMPTON",
-        "state": "QLD",
-        "postcode": "4701",
-        "telephone": "+61 7 4914 0770",
-        "facilities": [
-            "trailers",
-            "bdouble_access",
-            "rigid_access",
-            "road_train_access",
-            "truck_suitable_site",
-            "cash_point",
-            "toilet",
-            "wifi",
-            "takeaway_food_offer",
-            "bp_rewards_redemption",
-            "bp_rewards_cents_per_litre",
-            "loyalty",
-            "pump_rewards",
-            "bpmeplus",
-            "bpme_technically_enabled",
-            "truck_only",
-            "restaurant",
-            "takeaway_food",
-            "mobile_enabled"
-        ],
-        "products": [
-            "ad_blue_cannister",
-            "lpg",
-            "premium_unlead",
-            "ultimate_diesel",
-            "ultimate_unleaded",
-            "unlead",
-            "ad_blue"
-        ],
-        "website": null,
-        "watchlist_id": null,
-        "formatted_address": "2 AQUATIC PLACE, PARK AVENUE\n4701\nROCKHAMPTON",
-        "channel_of_trade": null
-    },
-    {
         "id": "AU-7650",
         "name": "BP OPT KELLERBERRIN",
         "lat": -31.6254,
@@ -49877,7 +49841,6 @@
         "postcode": "4701",
         "telephone": "+61 7 4819 0007",
         "facilities": [
-            "open_24_hours",
             "bp_rewards_redemption",
             "bp_rewards_unlocked",
             "bp_rewards_cents_per_litre",

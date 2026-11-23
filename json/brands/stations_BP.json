@@ -7566,6 +7566,49 @@
         "channel_of_trade": null
     },
     {
+        "id": "AT-9897",
+        "name": "Steyr, Ennser Str. 10A",
+        "lat": 48.0543944,
+        "lng": 14.421037,
+        "site_brand": "BP",
+        "country_code": "AT",
+        "address": "Ennser Stra\u00dfe 10 A",
+        "city": "Steyr",
+        "state": null,
+        "postcode": "4400",
+        "telephone": "+43 7252 82255",
+        "facilities": [
+            "open_24_hours",
+            "tobacco",
+            "car_wash",
+            "high_speed_pump",
+            "truck_parking",
+            "truck_suitable_site",
+            "toilet",
+            "merkur",
+            "shop",
+            "bakery_bistro",
+            "restaurant",
+            "wild_bean_cafe",
+            "accepts_routex_cards",
+            "accepts_toll_payments",
+            "reminder_service",
+            "open_saturday",
+            "open_sunday"
+        ],
+        "products": [
+            "ad_blue_cannister",
+            "diesel_on",
+            "ultimate",
+            "ultimate_unleaded",
+            "unleaded_95"
+        ],
+        "website": null,
+        "watchlist_id": null,
+        "formatted_address": "Ennser Stra\u00dfe 10 A\n4400\nSteyr",
+        "channel_of_trade": null
+    },
+    {
         "id": "AT-9898",
         "name": "Graz, Puntigamer Str. 130",
         "lat": 47.0335,
@@ -21850,6 +21893,7 @@
             "mobile_enabled"
         ],
         "products": [
+            "bppulse",
             "e10",
             "lpg",
             "premium_unlead",
@@ -25195,7 +25239,10 @@
         "postcode": "5353",
         "telephone": "+61 8 8151 1211",
         "facilities": [
-            "toilet"
+            "toilet",
+            "barista_coffee",
+            "food_offer_instore",
+            "restaurant"
         ],
         "products": [
             "regular_diesel",
@@ -25340,6 +25387,42 @@
         "website": null,
         "watchlist_id": null,
         "formatted_address": "ZUPPS ROAD\n4419\nWANDOAN",
+        "channel_of_trade": null
+    },
+    {
+        "id": "AU-1627",
+        "name": "BP NEWTOWN",
+        "lat": -38.1579,
+        "lng": 144.3334,
+        "site_brand": "BP",
+        "country_code": "AU",
+        "address": "404 Shannon Avenue",
+        "city": "Newtown",
+        "state": "VIC",
+        "postcode": "3220",
+        "telephone": "+61 3 5272 1289",
+        "facilities": [
+            "toilet",
+            "krispy_kreme_donuts",
+            "food_offer_instore",
+            "bp_rewards_redemption",
+            "bp_rewards_unlocked",
+            "bp_rewards_cents_per_litre",
+            "loyalty",
+            "pump_rewards",
+            "restaurant"
+        ],
+        "products": [
+            "ad_blue_cannister",
+            "regular_diesel",
+            "ultimate_diesel",
+            "ultimate_unleaded",
+            "unlead",
+            "ad_blue"
+        ],
+        "website": null,
+        "watchlist_id": null,
+        "formatted_address": "404 Shannon Avenue\n3220\nNewtown",
         "channel_of_trade": null
     },
     {
@@ -31492,6 +31575,7 @@
         ],
         "products": [
             "ad_blue_cannister",
+            "ad_blue_pump",
             "e10",
             "lpg",
             "ultimate_diesel",
@@ -38235,7 +38319,10 @@
             "bp_rewards_cents_per_litre",
             "loyalty",
             "pump_rewards",
-            "truck_only"
+            "bpmeplus",
+            "bpme_technically_enabled",
+            "truck_only",
+            "mobile_enabled"
         ],
         "products": [
             "ad_blue_cannister",
@@ -43939,40 +44026,6 @@
         "channel_of_trade": null
     },
     {
-        "id": "AU-6043",
-        "name": "BP BAKERVILLE (RAKICH STORE)",
-        "lat": -31.7976,
-        "lng": 116.0213,
-        "site_brand": "BP",
-        "country_code": "AU",
-        "address": "1084 GREAT NORTHERN HIGHWAY",
-        "city": "BASKERVILLE",
-        "state": "WA",
-        "postcode": "6056",
-        "telephone": "+61 8 9296 4377",
-        "facilities": [
-            "rigid_access",
-            "cash_point",
-            "toilet",
-            "takeaway_food_offer",
-            "restaurant",
-            "takeaway_food"
-        ],
-        "products": [
-            "ad_blue_cannister",
-            "e10",
-            "lpg",
-            "premium_unlead",
-            "regular_diesel",
-            "unlead",
-            "ad_blue"
-        ],
-        "website": null,
-        "watchlist_id": null,
-        "formatted_address": "1084 GREAT NORTHERN HIGHWAY\n6056\nBASKERVILLE",
-        "channel_of_trade": null
-    },
-    {
         "id": "AU-6048",
         "name": "BP OPT WILCANNIA",
         "lat": -31.562292,
@@ -48003,6 +48056,7 @@
             "barista_coffee",
             "takeaway_food_offer",
             "food_offer_instore",
+            "bp_rewards_unlocked",
             "bp_rewards_cents_per_litre",
             "loyalty",
             "pump_rewards",
@@ -56045,53 +56099,6 @@
         "channel_of_trade": null
     },
     {
-        "id": "AU-7649",
-        "name": "BP AQUATIC PLACE (ROCKHAMPTON)",
-        "lat": -23.3569,
-        "lng": 150.5196,
-        "site_brand": "BP",
-        "country_code": "AU",
-        "address": "2 AQUATIC PLACE, PARK AVENUE",
-        "city": "ROCKHAMPTON",
-        "state": "QLD",
-        "postcode": "4701",
-        "telephone": "+61 7 4914 0770",
-        "facilities": [
-            "trailers",
-            "bdouble_access",
-            "rigid_access",
-            "road_train_access",
-            "truck_suitable_site",
-            "cash_point",
-            "toilet",
-            "wifi",
-            "takeaway_food_offer",
-            "bp_rewards_redemption",
-            "bp_rewards_cents_per_litre",
-            "loyalty",
-            "pump_rewards",
-            "bpmeplus",
-            "bpme_technically_enabled",
-            "truck_only",
-            "restaurant",
-            "takeaway_food",
-            "mobile_enabled"
-        ],
-        "products": [
-            "ad_blue_cannister",
-            "lpg",
-            "premium_unlead",
-            "ultimate_diesel",
-            "ultimate_unleaded",
-            "unlead",
-            "ad_blue"
-        ],
-        "website": null,
-        "watchlist_id": null,
-        "formatted_address": "2 AQUATIC PLACE, PARK AVENUE\n4701\nROCKHAMPTON",
-        "channel_of_trade": null
-    },
-    {
         "id": "AU-7650",
         "name": "BP OPT KELLERBERRIN",
         "lat": -31.6254,
@@ -57809,7 +57816,6 @@
         "postcode": "4701",
         "telephone": "+61 7 4819 0007",
         "facilities": [
-            "open_24_hours",
             "bp_rewards_redemption",
             "bp_rewards_unlocked",
             "bp_rewards_cents_per_litre",
@@ -85091,6 +85097,38 @@
         "channel_of_trade": null
     },
     {
+        "id": "ES-1073870600",
+        "name": "SAN MARTIN I",
+        "lat": 40.3574,
+        "lng": -3.8374,
+        "site_brand": "BP",
+        "country_code": "ES",
+        "address": "CR ALCORCON-S.M.VALDEIG- DIR.S.M KM 1,5",
+        "city": "ALCORCON",
+        "state": null,
+        "postcode": "28922",
+        "telephone": "",
+        "facilities": [
+            "car_wash",
+            "accepts_routex_cards",
+            "open_saturday",
+            "open_sunday"
+        ],
+        "products": [
+            "ad_blue_cannister",
+            "ad_blue_pump",
+            "diesel_on",
+            "ultimate",
+            "ultimate_unleaded",
+            "unleaded_95",
+            "ad_blue"
+        ],
+        "website": null,
+        "watchlist_id": null,
+        "formatted_address": "CR ALCORCON-S.M.VALDEIG- DIR.S.M KM 1,5\n28922\nALCORCON",
+        "channel_of_trade": null
+    },
+    {
         "id": "ES-1082129467",
         "name": "bp POLANCO",
         "lat": 43.3915,
@@ -87020,7 +87058,7 @@
         "lng": -0.6815,
         "site_brand": "BP",
         "country_code": "ES",
-        "address": "Pol. Ind. La Margal  P 16",
+        "address": "Carrer Gregal, Pol. Ind. la Marjal",
         "city": "ONIL",
         "state": null,
         "postcode": "03430",
@@ -87044,7 +87082,7 @@
         ],
         "website": null,
         "watchlist_id": null,
-        "formatted_address": "Pol. Ind. La Margal  P 16\n03430\nONIL",
+        "formatted_address": "Carrer Gregal, Pol. Ind. la Marjal\n03430\nONIL",
         "channel_of_trade": null
     },
     {
@@ -92188,46 +92226,6 @@
         "channel_of_trade": null
     },
     {
-        "id": "ES-16493",
-        "name": "bp SAN MARTIN I",
-        "lat": 40.3574,
-        "lng": -3.8374,
-        "site_brand": "BP",
-        "country_code": "ES",
-        "address": "CR ALCORCON-SAN MARTIN KM 1,5",
-        "city": "ALCORCON",
-        "state": null,
-        "postcode": "28922",
-        "telephone": "",
-        "facilities": [
-            "open_24_hours",
-            "alcohol",
-            "tobacco",
-            "car_wash",
-            "truck_suitable_site",
-            "disabled_facilities",
-            "toilet",
-            "shop",
-            "bakery_bistro",
-            "bistro",
-            "accepts_routex_cards",
-            "open_saturday",
-            "open_sunday"
-        ],
-        "products": [
-            "ad_blue_cannister",
-            "diesel_on",
-            "electricity",
-            "ultimate",
-            "ultimate_unleaded",
-            "unleaded_95"
-        ],
-        "website": null,
-        "watchlist_id": null,
-        "formatted_address": "CR ALCORCON-SAN MARTIN KM 1,5\n28922\nALCORCON",
-        "channel_of_trade": null
-    },
-    {
         "id": "ES-16496",
         "name": "bp PINEDO",
         "lat": 39.4206,
@@ -93714,6 +93712,7 @@
             "high_speed_pump",
             "truck_suitable_site",
             "toilet",
+            "shop",
             "bistro",
             "accepts_routex_cards",
             "open_saturday",
@@ -100595,7 +100594,7 @@
         "lng": -5.5502,
         "site_brand": "BP",
         "country_code": "ES",
-        "address": "CARRETERA DE VILLAMARTIN",
+        "address": "CALLE VILLAMARTIN 90",
         "city": "ARAHAL",
         "state": null,
         "postcode": "41600",
@@ -100613,7 +100612,7 @@
         ],
         "website": null,
         "watchlist_id": null,
-        "formatted_address": "CARRETERA DE VILLAMARTIN\n41600\nARAHAL",
+        "formatted_address": "CALLE VILLAMARTIN 90\n41600\nARAHAL",
         "channel_of_trade": null
     },
     {
@@ -101054,6 +101053,37 @@
         "website": null,
         "watchlist_id": null,
         "formatted_address": "Calle Marc Gene  2 - 4\n28918\nLEGANES",
+        "channel_of_trade": null
+    },
+    {
+        "id": "ES-248437719",
+        "name": "SAN MARTIN II",
+        "lat": 40.3571,
+        "lng": -3.8375,
+        "site_brand": "BP",
+        "country_code": "ES",
+        "address": "CR ALCORCON-S.M VALDEIG D-MADRID",
+        "city": "ALCORCON",
+        "state": null,
+        "postcode": "28922",
+        "telephone": "",
+        "facilities": [
+            "accepts_routex_cards",
+            "open_saturday",
+            "open_sunday"
+        ],
+        "products": [
+            "ad_blue_cannister",
+            "ad_blue_pump",
+            "diesel_on",
+            "ultimate",
+            "ultimate_unleaded",
+            "unleaded_95",
+            "ad_blue"
+        ],
+        "website": null,
+        "watchlist_id": null,
+        "formatted_address": "CR ALCORCON-S.M VALDEIG D-MADRID\n28922\nALCORCON",
         "channel_of_trade": null
     },
     {
@@ -107600,8 +107630,8 @@
         "lng": -1.93447,
         "site_brand": "BP",
         "country_code": "ES",
-        "address": "AUTOVIA A-7 MURCIA-ALMERIA SALIDA 537",
-        "city": "ANTAS - ALMERIA",
+        "address": "Cr A-7 Salida 6927.",
+        "city": "ANTAS",
         "state": null,
         "postcode": "04628",
         "telephone": "+34 601 64 59 62",
@@ -107634,7 +107664,7 @@
         ],
         "website": null,
         "watchlist_id": null,
-        "formatted_address": "AUTOVIA A-7 MURCIA-ALMERIA SALIDA 537\n04628\nANTAS - ALMERIA",
+        "formatted_address": "Cr A-7 Salida 6927.\n04628\nANTAS",
         "channel_of_trade": null
     },
     {
@@ -108608,42 +108638,6 @@
         "website": null,
         "watchlist_id": null,
         "formatted_address": "C/ L ALITRA, S/N\n46930\nQUART DE POBLET",
-        "channel_of_trade": null
-    },
-    {
-        "id": "ES-814801787",
-        "name": "bp SAN MARTIN II",
-        "lat": 40.3571,
-        "lng": -3.8375,
-        "site_brand": "BP",
-        "country_code": "ES",
-        "address": "CR ALCORCON-SAN MARTIN KM 1,5",
-        "city": "ALCORCON",
-        "state": null,
-        "postcode": "28922",
-        "telephone": "",
-        "facilities": [
-            "alcohol",
-            "tobacco",
-            "jet_wash",
-            "truck_suitable_site",
-            "disabled_facilities",
-            "toilet",
-            "shop",
-            "accepts_routex_cards",
-            "open_saturday",
-            "open_sunday"
-        ],
-        "products": [
-            "ad_blue_cannister",
-            "diesel_on",
-            "ultimate",
-            "ultimate_unleaded",
-            "unleaded_95"
-        ],
-        "website": null,
-        "watchlist_id": null,
-        "formatted_address": "CR ALCORCON-SAN MARTIN KM 1,5\n28922\nALCORCON",
         "channel_of_trade": null
     },
     {
@@ -110426,6 +110420,7 @@
         "telephone": "+44 1737 241016",
         "facilities": [
             "alcohol",
+            "cash_point",
             "toilet",
             "bakery_bistro",
             "bistro",
@@ -112318,7 +112313,6 @@
             "jet_wash",
             "bunker_site",
             "truck_suitable_site",
-            "cash_point",
             "bakery_bistro",
             "bistro",
             "wild_bean_cafe",
@@ -112792,6 +112786,7 @@
             "alcohol",
             "car_wash",
             "jet_wash",
+            "cash_point",
             "toilet",
             "wifi",
             "bakery_bistro",
@@ -116316,6 +116311,7 @@
         "facilities": [
             "alcohol",
             "jet_wash",
+            "cash_point",
             "bistro",
             "accepts_routex_cards",
             "open_saturday",
@@ -117846,6 +117842,7 @@
         "facilities": [
             "alcohol",
             "jet_wash",
+            "cash_point",
             "disabled_facilities",
             "toilet",
             "bistro",
@@ -118290,6 +118287,7 @@
             "open_24_hours",
             "alcohol",
             "car_wash",
+            "cash_point",
             "disabled_facilities",
             "toilet",
             "bakery_bistro",
@@ -119889,6 +119887,7 @@
             "open_24_hours",
             "bunker_site",
             "truck_suitable_site",
+            "cash_point",
             "disabled_facilities",
             "toilet",
             "wifi",
@@ -121311,7 +121310,6 @@
         "facilities": [
             "alcohol",
             "jet_wash",
-            "cash_point",
             "toilet",
             "bistro",
             "accepts_routex_cards",
@@ -122004,6 +122002,7 @@
             "alcohol",
             "car_wash",
             "jet_wash",
+            "cash_point",
             "toilet",
             "bakery_bistro",
             "bistro",
@@ -122880,7 +122879,6 @@
             "open_24_hours",
             "alcohol",
             "jet_wash",
-            "cash_point",
             "toilet",
             "wifi",
             "bistro",
@@ -124534,6 +124532,7 @@
         "facilities": [
             "open_24_hours",
             "car_wash",
+            "cash_point",
             "wifi",
             "bistro",
             "accepts_routex_cards",
@@ -124707,7 +124706,6 @@
         "telephone": "+44 1582 471232",
         "facilities": [
             "alcohol",
-            "cash_point",
             "wifi",
             "bistro",
             "accepts_routex_cards",
@@ -126766,6 +126764,7 @@
         "telephone": "",
         "facilities": [
             "open_24_hours",
+            "alcohol",
             "jet_wash",
             "bunker_site",
             "truck_suitable_site",
@@ -127222,6 +127221,7 @@
             "car_wash",
             "jet_wash",
             "bunker_site",
+            "cash_point",
             "bakery_bistro",
             "bistro",
             "accepts_routex_cards",
@@ -127423,6 +127423,7 @@
             "open_24_hours",
             "bunker_site",
             "truck_suitable_site",
+            "cash_point",
             "disabled_facilities",
             "toilet",
             "wifi",
@@ -132311,7 +132312,6 @@
             "high_speed_pump",
             "truck_parking",
             "truck_suitable_site",
-            "cash_point",
             "bakery_bistro",
             "bistro",
             "wild_bean_cafe",
@@ -135894,6 +135894,7 @@
         "facilities": [
             "open_24_hours",
             "alcohol",
+            "cash_point",
             "disabled_facilities",
             "toilet",
             "bakery_bistro",
@@ -139687,6 +139688,7 @@
             "open_24_hours",
             "bunker_site",
             "truck_suitable_site",
+            "cash_point",
             "disabled_facilities",
             "toilet",
             "motorway_site",
@@ -141977,6 +141979,7 @@
             "high_speed_pump",
             "truck_parking",
             "truck_suitable_site",
+            "cash_point",
             "disabled_facilities",
             "toilet",
             "motorway_site",
@@ -142020,6 +142023,7 @@
             "high_speed_pump",
             "truck_parking",
             "truck_suitable_site",
+            "cash_point",
             "disabled_facilities",
             "toilet",
             "motorway_site",
@@ -143309,7 +143313,6 @@
             "jet_wash",
             "bunker_site",
             "truck_suitable_site",
-            "cash_point",
             "bistro",
             "accepts_routex_cards",
             "open_saturday",
@@ -146564,7 +146567,7 @@
         "city": "NEWPORT BROUGH",
         "state": null,
         "postcode": "HU15 2RD",
-        "telephone": "+44 1430 425038",
+        "telephone": "+44 1430 424119",
         "facilities": [
             "open_24_hours",
             "alcohol",
@@ -146573,7 +146576,6 @@
             "high_speed_pump",
             "truck_parking",
             "truck_suitable_site",
-            "cash_point",
             "disabled_facilities",
             "toilet",
             "bakery_bistro",
@@ -147440,6 +147442,7 @@
             "high_speed_pump",
             "truck_parking",
             "truck_suitable_site",
+            "cash_point",
             "disabled_facilities",
             "toilet",
             "motorway_site",
@@ -147484,6 +147487,7 @@
             "high_speed_pump",
             "truck_parking",
             "truck_suitable_site",
+            "cash_point",
             "disabled_facilities",
             "toilet",
             "motorway_site",
@@ -148158,7 +148162,6 @@
             "alcohol",
             "bunker_site",
             "truck_suitable_site",
-            "cash_point",
             "disabled_facilities",
             "toilet",
             "bakery_bistro",
@@ -154254,6 +154257,7 @@
             "open_24_hours",
             "bunker_site",
             "truck_suitable_site",
+            "cash_point",
             "disabled_facilities",
             "toilet",
             "motorway_site",
@@ -176017,6 +176021,7 @@
         "postcode": "15228",
         "telephone": "+62 811-1990-0606",
         "facilities": [
+            "open_24_hours",
             "tires_pump_up",
             "cash_point",
             "toilet",
@@ -176049,6 +176054,7 @@
         "postcode": "15332",
         "telephone": "+62 811-1990-0606",
         "facilities": [
+            "open_24_hours",
             "tires_pump_up",
             "tyre_service",
             "cash_point",
@@ -176114,6 +176120,7 @@
         "postcode": "15159",
         "telephone": "+62 811-1990-0606",
         "facilities": [
+            "open_24_hours",
             "tires_pump_up",
             "tyre_service",
             "cash_point",
@@ -176429,6 +176436,7 @@
         "postcode": "17214",
         "telephone": "+62 811-1990-0606",
         "facilities": [
+            "open_24_hours",
             "tires_pump_up",
             "toilet",
             "musholla",
@@ -208760,46 +208768,6 @@
         "channel_of_trade": null
     },
     {
-        "id": "PL-1326507334",
-        "name": "NIEMCZA",
-        "lat": 50.72158,
-        "lng": 16.82573,
-        "site_brand": "BP",
-        "country_code": "PL",
-        "address": "OSIEDLE PODMIEJSKIE 1A",
-        "city": "NIEMCZA",
-        "state": null,
-        "postcode": "58-230",
-        "telephone": "+48 74 837 61 39",
-        "facilities": [
-            "open_24_hours",
-            "high_speed_pump",
-            "truck_suitable_site",
-            "disabled_facilities",
-            "toilet",
-            "shop",
-            "restaurant",
-            "wild_bean_cafe",
-            "accepts_routex_cards",
-            "open_saturday",
-            "open_sunday"
-        ],
-        "products": [
-            "ad_blue_cannister",
-            "ad_blue_pump",
-            "diesel_on",
-            "lpg",
-            "ultimate",
-            "ultimate_unleaded",
-            "unleaded_95",
-            "ad_blue"
-        ],
-        "website": null,
-        "watchlist_id": null,
-        "formatted_address": "OSIEDLE PODMIEJSKIE 1A\n58-230\nNIEMCZA",
-        "channel_of_trade": null
-    },
-    {
         "id": "PL-1327386585",
         "name": "KAMIEN POLUDNIE",
         "lat": 54.476031,
@@ -217847,6 +217815,35 @@
         "channel_of_trade": null
     },
     {
+        "id": "PL-30354389",
+        "name": "ZYTOWAN",
+        "lat": 52.0175,
+        "lng": 14.750556,
+        "site_brand": "BP",
+        "country_code": "PL",
+        "address": "ZYTOWAN 36",
+        "city": "GUBIN",
+        "state": null,
+        "postcode": "66-620",
+        "telephone": "",
+        "facilities": [
+            "shop",
+            "wild_bean_cafe",
+            "accepts_routex_cards",
+            "open_saturday",
+            "open_sunday"
+        ],
+        "products": [
+            "ultimate",
+            "ultimate_unleaded",
+            "unleaded_95"
+        ],
+        "website": null,
+        "watchlist_id": "30354389",
+        "formatted_address": "ZYTOWAN 36\n66-620\nGUBIN",
+        "channel_of_trade": null
+    },
+    {
         "id": "PL-306376377",
         "name": "KASZUBY",
         "lat": 54.607045,
@@ -220819,6 +220816,7 @@
         "postcode": "36-204",
         "telephone": "",
         "facilities": [
+            "open_24_hours",
             "accepts_routex_cards",
             "open_saturday",
             "open_sunday"
