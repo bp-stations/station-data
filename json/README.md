@@ -3,22 +3,22 @@ This is the data for BP stations like aral.
 
 # Stats
 
-Total station count: 17640
+Total station count: 17630
 ## By Country
 
 | Country | Count
 | - | - 
-| NZ | 268
-| AU | 1435
+| NZ | 269
+| AU | 1433
 | ES | 695
 | US | 8485
-| PL | 580
+| PL | 577
 | GR | 699
 | AT | 210
 | DE | 2370
 | CH | 602
 | GB | 1162
-| NL | 281
+| NL | 275
 | LU | 67
 | PT | 482
 | ID | 75
@@ -27,7 +27,7 @@ Total station count: 17640
 
 | Brand | Count
 | - | - 
-| BP | 13484
+| BP | 13474
 | Thorntons | 165
 | ARAL Tankstelle | 2269
 | Aral pulse Ladestation | 101

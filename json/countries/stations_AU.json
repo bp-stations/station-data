@@ -4740,6 +4740,7 @@
             "lpg",
             "premium_unlead",
             "regular_diesel",
+            "ultimate_diesel",
             "unlead",
             "ad_blue"
         ],
@@ -12873,37 +12874,6 @@
         "channel_of_trade": null
     },
     {
-        "id": "AU-1292",
-        "name": "BP GOOLWA CADELL ST",
-        "lat": -35.4995,
-        "lng": 138.7812,
-        "site_brand": "BP",
-        "country_code": "AU",
-        "address": "36 Cadell Street",
-        "city": "Goolwa",
-        "state": "SA",
-        "postcode": "5214",
-        "telephone": "+61 8 8555 2889",
-        "facilities": [
-            "bp_rewards_redemption",
-            "bp_rewards_unlocked",
-            "bp_rewards_cents_per_litre",
-            "loyalty",
-            "pump_rewards"
-        ],
-        "products": [
-            "premium_unlead",
-            "regular_diesel",
-            "ultimate_diesel",
-            "ultimate_unleaded",
-            "unlead"
-        ],
-        "website": null,
-        "watchlist_id": null,
-        "formatted_address": "36 Cadell Street\n5214\nGoolwa",
-        "channel_of_trade": null
-    },
-    {
         "id": "AU-1295",
         "name": "BP CAVAN DEPOT",
         "lat": -34.8254,
@@ -13723,7 +13693,8 @@
         "products": [
             "e10",
             "regular_diesel",
-            "ultimate_unleaded"
+            "ultimate_unleaded",
+            "unlead"
         ],
         "website": null,
         "watchlist_id": null,
@@ -15535,6 +15506,7 @@
         "products": [
             "e10",
             "lpg",
+            "premium_unlead",
             "regular_diesel",
             "ultimate_diesel",
             "ultimate_unleaded",
@@ -16962,6 +16934,7 @@
             "mobile_enabled"
         ],
         "products": [
+            "regular_diesel",
             "ultimate_diesel",
             "ultimate_unleaded",
             "unlead"
@@ -17267,6 +17240,9 @@
             "toilet",
             "barista_coffee",
             "food_offer_instore",
+            "bp_rewards_unlocked",
+            "loyalty",
+            "pump_rewards",
             "restaurant"
         ],
         "products": [
@@ -17508,7 +17484,9 @@
             "bp_rewards_cents_per_litre",
             "loyalty",
             "pump_rewards",
-            "bpmeplus"
+            "bpmeplus",
+            "bpme_technically_enabled",
+            "mobile_enabled"
         ],
         "products": [
             "ultimate_diesel",
@@ -17636,7 +17614,12 @@
             "loyalty",
             "pump_rewards"
         ],
-        "products": [],
+        "products": [
+            "premium_unlead",
+            "ultimate_diesel",
+            "ultimate_unleaded",
+            "unlead"
+        ],
         "website": null,
         "watchlist_id": null,
         "formatted_address": "1358 Centre Road\n3169\nClayton South",
@@ -33220,7 +33203,7 @@
         "city": "PORT MACQUARIE",
         "state": "NSW",
         "postcode": "2444",
-        "telephone": "+61 452 440 450",
+        "telephone": "+61 451 595 482",
         "facilities": [
             "open_24_hours",
             "gift_card",
@@ -36195,7 +36178,7 @@
         "city": "SALMON GUMS",
         "state": "WA",
         "postcode": "6445",
-        "telephone": "+61 404 435 104",
+        "telephone": "",
         "facilities": [],
         "products": [
             "ad_blue_cannister",
@@ -40367,6 +40350,7 @@
             "takeaway_food_offer",
             "food_offer_instore",
             "bp_rewards_redemption",
+            "bp_rewards_unlocked",
             "bp_rewards_cents_per_litre",
             "bp_rewards_member_pricing",
             "loyalty",
@@ -41133,51 +41117,6 @@
         "website": null,
         "watchlist_id": null,
         "formatted_address": "327-333 PRINCES HWY (CNR ROCLA RD)\n3844\nTRARALGON",
-        "channel_of_trade": null
-    },
-    {
-        "id": "AU-6951",
-        "name": "BP LIVERPOOL",
-        "lat": -33.9276,
-        "lng": 150.9094,
-        "site_brand": "BP",
-        "country_code": "AU",
-        "address": "69 HOXTON ROAD",
-        "city": "LIVERPOOL",
-        "state": "NSW",
-        "postcode": "2170",
-        "telephone": "+61 2 8819 4117",
-        "facilities": [
-            "open_24_hours",
-            "gift_card",
-            "rigid_access",
-            "cash_point",
-            "toilet",
-            "wifi",
-            "takeaway_food_offer",
-            "bp_rewards_redemption",
-            "bp_rewards_unlocked",
-            "bp_rewards_cents_per_litre",
-            "loyalty",
-            "pump_rewards",
-            "restaurant",
-            "takeaway_food"
-        ],
-        "products": [
-            "ad_blue_cannister",
-            "ad_blue_pump",
-            "auto_gas",
-            "e10",
-            "lpg",
-            "premium_unlead",
-            "regular_diesel",
-            "ultimate_diesel",
-            "ultimate_unleaded",
-            "ad_blue"
-        ],
-        "website": null,
-        "watchlist_id": null,
-        "formatted_address": "69 HOXTON ROAD\n2170\nLIVERPOOL",
         "channel_of_trade": null
     },
     {
@@ -44867,6 +44806,7 @@
         ],
         "products": [
             "ad_blue_cannister",
+            "ad_blue_pump",
             "lpg",
             "premium_unlead",
             "regular_diesel",
@@ -46290,7 +46230,7 @@
         "city": "PACIFIC PARADISE",
         "state": "QLD",
         "postcode": "4564",
-        "telephone": "+61 7 5448 7279",
+        "telephone": "",
         "facilities": [
             "food_offer_instore",
             "bp_rewards_redemption",
@@ -47922,6 +47862,7 @@
         ],
         "products": [
             "regular_diesel",
+            "ultimate_diesel",
             "ultimate_unleaded",
             "unlead"
         ],
